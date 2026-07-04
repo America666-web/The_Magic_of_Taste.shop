@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Волшебная пекарня «Магия вкуса» — свежие десерты с доставкой</title>
+  <meta name="description" content="Волшебная пекарня Магия вкуса — авторские торты, печенье и десерты ручной работы. Бесплатная доставка от 800 ₽. Закажите волшебство на дом!">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ФИКСИРОВАННЫЕ ЗВЁЗДЫ НА ВСЁМ ФОНЕ -->
+  <div class="stars-bg" aria-hidden="true">
+    <div class="star" style="--x:5%;--y:8%;--s:1.2;--d:3s;--delay:0s;">✦</div>
+    <div class="star" style="--x:15%;--y:18%;--s:0.7;--d:2.5s;--delay:0.5s;">✧</div>
+    <div class="star" style="--x:25%;--y:5%;--s:1.5;--d:4s;--delay:1s;">✦</div>
+    <div class="star" style="--x:35%;--y:25%;--s:0.9;--d:3.2s;--delay:0.3s;">✧</div>
+    <div class="star" style="--x:45%;--y:12%;--s:1.1;--d:2.8s;--delay:1.5s;">✦</div>
+    <div class="star" style="--x:55%;--y:7%;--s:0.6;--d:3.5s;--delay:0.8s;">✧</div>
+    <div class="star" style="--x:65%;--y:20%;--s:1.4;--d:4.2s;--delay:2s;">✦</div>
+    <div class="star" style="--x:72%;--y:9%;--s:0.8;--d:2.7s;--delay:0.2s;">✧</div>
+    <div class="star" style="--x:80%;--y:15%;--s:1.3;--d:3.8s;--delay:1.2s;">✦</div>
+    <div class="star" style="--x:88%;--y:22%;--s:1.0;--d:3.1s;--delay:0.7s;">✧</div>
+    <div class="star" style="--x:93%;--y:4%;--s:0.5;--d:2.4s;--delay:1.8s;">✦</div>
+    <div class="star" style="--x:10%;--y:35%;--s:1.6;--d:4.5s;--delay:0.4s;">✧</div>
+    <div class="star" style="--x:30%;--y:40%;--s:0.9;--d:3.3s;--delay:1.1s;">✦</div>
+    <div class="star" style="--x:50%;--y:32%;--s:1.2;--d:3.6s;--delay:0.9s;">✧</div>
+    <div class="star" style="--x:70%;--y:38%;--s:0.7;--d:2.9s;--delay:1.6s;">✦</div>
+    <div class="star" style="--x:85%;--y:30%;--s:1.5;--d:4.1s;--delay:0.1s;">✧</div>
+  </div>
+
+  <!-- ШАПКА -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__icon">✦</span>
+        <span class="logo__text">Магия вкуса</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav__link nav__link--active">Главная</a>
+        <a href="catalog.html" class="nav__link">Каталог</a>
+        <a href="index.html#about" class="nav__link">О нас</a>
+        <a href="index.html#reviews" class="nav__link">Отзывы</a>
+        <a href="index.html#contacts" class="nav__link">Контакты</a>
+      </nav>
+      <a href="cart.html" class="cart-btn-header" aria-label="Корзина">
+        <span class="cart-btn-header__icon">◫</span>
+        <span class="cart-btn-header__text">Корзина</span>
+        <span class="cart-btn-header__count" id="cart-count-header">0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO-СЕКЦИЯ -->
+  <section class="hero">
+    <div class="hero__sparkles" aria-hidden="true">
+      <span class="hero-sparkle" style="--x:10%;--y:15%;--d:6s;--delay:0s;">✦</span>
+      <span class="hero-sparkle" style="--x:30%;--y:60%;--d:7s;--delay:1s;">✧</span>
+      <span class="hero-sparkle" style="--x:55%;--y:25%;--d:5.5s;--delay:0.5s;">✦</span>
+      <span class="hero-sparkle" style="--x:75%;--y:70%;--d:6.5s;--delay:2s;">✧</span>
+      <span class="hero-sparkle" style="--x:90%;--y:35%;--d:5s;--delay:1.5s;">✦</span>
+    </div>
+    <div class="container hero__content">
+      <p class="hero__badge">✦ Пекарня с душой с 2018 года</p>
+      <h1 class="hero__title">Десерты,<br>в которые влюбляются<br>с первого кусочка</h1>
+      <p class="hero__subtitle">Авторские рецепты, натуральные ингредиенты и щепотка магии в каждом заказе. Доставка по городу и области.</p>
+      <div class="hero__actions">
+        <a href="catalog.html" class="btn btn--primary">Смотреть каталог <span class="btn__arrow">→</span></a>
+        <a href="#advantages" class="btn btn--outline">Узнать больше</a>
+      </div>
+      <div class="hero__stats">
+        <div class="hero-stat"><strong>12 000+</strong><span>довольных клиентов</span></div>
+        <div class="hero-stat"><strong>45</strong><span>видов десертов</span></div>
+        <div class="hero-stat"><strong>4,9</strong><span>рейтинг на отзовиках</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПРЕИМУЩЕСТВА -->
+  <section class="advantages" id="advantages">
+    <div class="container">
+      <h2 class="section-title">Почему выбирают нас</h2>
+      <div class="advantages__grid">
+        <div class="advantage-card">
+          <span class="advantage-card__icon">🌿</span>
+          <h3>Натуральные продукты</h3>
+          <p>Никаких искусственных красителей, ароматизаторов и консервантов. Только свежие фермерские продукты.</p>
+        </div>
+        <div class="advantage-card">
+          <span class="advantage-card__icon">🎂</span>
+          <h3>Авторские рецепты</h3>
+          <p>Каждый десерт создан нашим шеф-кондитером. Вы не найдёте таких вкусов больше нигде.</p>
+        </div>
+        <div class="advantage-card">
+          <span class="advantage-card__icon">🚚</span>
+          <h3>Быстрая доставка</h3>
+          <p>Доставляем в день заказа. Бережная упаковка сохраняет свежесть и красоту десерта.</p>
+        </div>
+        <div class="advantage-card">
+          <span class="advantage-card__icon">⭐</span>
+          <h3>Гарантия качества</h3>
+          <p>Если вам не понравится десерт — вернём деньги. Нам важно, чтобы вы остались довольны.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПОПУЛЯРНЫЕ ТОВАРЫ -->
+  <section class="featured">
+    <div class="container">
+      <h2 class="section-title">Популярные десерты</h2>
+      <div class="featured__grid" id="featured-products">
+        <!-- JS-рендер -->
+      </div>
+      <div class="featured__cta">
+        <a href="catalog.html" class="btn btn--primary">Весь каталог <span class="btn__arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ОТЗЫВЫ -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <h2 class="section-title section-title--light">Что говорят наши клиенты</h2>
+      <div class="carousel" id="reviews-carousel">
+        <div class="carousel__track" id="reviews-track">
+          <div class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">Заказывали торт на день рождения дочери. Это было что-то невероятное! Вкусный, красивый, свежий. Дочь сказала, что это лучший торт в её жизни. Спасибо огромное вашей команде за такое чудо!</p>
+            <div class="review-card__author">Анна К., домохозяйка</div>
+          </div>
+          <div class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">Брал набор печенья в офис на Новый год. Коллеги были в восторге! Всё очень вкусное, красиво упаковано, привезли точно вовремя. Теперь буду постоянным клиентом.</p>
+            <div class="review-card__author">Дмитрий С., руководитель отдела</div>
+          </div>
+          <div class="review-card">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__text">Попробовала радужный кекс в кофейне и не смогла удержаться — заказала доставку на дом. Вкус точь-в-точь как в пекарне, доставили через 2 часа после заказа. Очень рекомендую!</p>
+            <div class="review-card__author">Елена М., маркетолог</div>
+          </div>
+          <div class="review-card">
+            <div class="review-card__stars">★★★★☆</div>
+            <p class="review-card__text">Очень вкусные десерты, особенно фисташковый торт. Единственный минус — курьер немного опоздал, но менеджер сразу позвонил и извинился. Сервис на высоте. Буду заказывать ещё.</p>
+            <div class="review-card__author">Ольга В., учитель</div>
+          </div>
+        </div>
+        <div class="carousel__controls">
+          <button class="carousel__btn carousel__btn--prev" aria-label="Предыдущий отзыв">◀</button>
+          <div class="carousel__dots" id="reviews-dots"></div>
+          <button class="carousel__btn carousel__btn--next" aria-label="Следующий отзыв">▶</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- О НАС -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2 class="section-title">Наша история</h2>
+      <div class="about__content">
+        <p>«Магия вкуса» началась с маленькой домашней пекарни в 2018 году. Основательница пекарни, Анна Соколова, с детства мечтала создавать десерты, которые будут приносить людям радость. После окончания кулинарной школы в Париже и стажировки у лучших кондитеров Европы, она вернулась в родной город и открыла свою пекарню.</p>
+        <p>Сегодня у нас работает команда из 12 профессионалов. Мы используем только натуральные ингредиенты от проверенных поставщиков: бельгийский шоколад, французское сливочное масло, итальянскую муку и свежие местные ягоды.</p>
+        <p>Каждый десерт — это маленькое произведение искусства, созданное с любовью и заботой о наших клиентах.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ -->
+  <section class="contacts" id="contacts">
+    <div class="container">
+      <h2 class="section-title section-title--light">Свяжитесь с нами</h2>
+      <div class="contacts__grid">
+        <div class="contacts__info">
+          <div class="contacts__item"><span class="contacts__icon">📍</span> г. Сказочный, ул. Радужная, 7</div>
+          <div class="contacts__item"><span class="contacts__icon">📞</span> +7 (123) 456-78-90</div>
+          <div class="contacts__item"><span class="contacts__icon">✉️</span> hello@magic-bakery.ru</div>
+          <div class="contacts__item"><span class="contacts__icon">🕐</span> Ежедневно с 09:00 до 21:00</div>
+        </div>
+        <div class="contacts__social">
+          <h3>Мы в соцсетях</h3>
+          <a href="#" class="social-link">Instagram</a>
+          <a href="#" class="social-link">Telegram</a>
+          <a href="#" class="social-link">ВКонтакте</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ФУТЕР -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Волшебная пекарня «Магия вкуса». Все права защищены.</p>
+      <p class="footer__sparkles">✦ ✧ ✦</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

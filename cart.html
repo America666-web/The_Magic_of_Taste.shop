@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Корзина — Волшебная пекарня «Магия вкуса»</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="stars-bg" aria-hidden="true">
+    <div class="star" style="--x:7%;--y:5%;--s:1.1;--d:3.3s;--delay:0s;">✦</div>
+    <div class="star" style="--x:20%;--y:12%;--s:0.7;--d:3.7s;--delay:0.8s;">✧</div>
+    <div class="star" style="--x:40%;--y:3%;--s:1.4;--d:2.9s;--delay:1.2s;">✦</div>
+    <div class="star" style="--x:60%;--y:18%;--s:0.9;--d:3.5s;--delay:0.4s;">✧</div>
+    <div class="star" style="--x:78%;--y:7%;--s:1.2;--d:4s;--delay:1.6s;">✦</div>
+    <div class="star" style="--x:90%;--y:15%;--s:0.6;--d:3.1s;--delay:0.1s;">✧</div>
+  </div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__icon">✦</span>
+        <span class="logo__text">Магия вкуса</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="catalog.html" class="nav__link">Каталог</a>
+        <a href="index.html#about" class="nav__link">О нас</a>
+        <a href="index.html#reviews" class="nav__link">Отзывы</a>
+        <a href="index.html#contacts" class="nav__link">Контакты</a>
+      </nav>
+      <a href="cart.html" class="cart-btn-header cart-btn-header--active" aria-label="Корзина">
+        <span class="cart-btn-header__icon">◫</span>
+        <span class="cart-btn-header__text">Корзина</span>
+        <span class="cart-btn-header__count" id="cart-count-header">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="cart-page">
+    <div class="container">
+      <h1 class="page-title">Корзина</h1>
+      <div id="cart-container">
+        <!-- JS-рендер -->
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Волшебная пекарня «Магия вкуса». Все права защищены.</p>
+      <p class="footer__sparkles">✦ ✧ ✦</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
